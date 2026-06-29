@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inscription in Devanagari Gujarati</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:20px;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+}
+
+h1{
+    text-align:center;
+    color:#8B0000;
+}
+
+img{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+select{
+    display:block;
+    margin:20px auto;
+    padding:10px;
+    font-size:16px;
+}
+
+p{
+    text-align:justify;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.info{
+    margin-bottom:20px;
+}
+
+.info strong{
+    color:#8B0000;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 id="title">Inscription in Devanagari Gujarati</h1>
+
+<img src="inscription.jpg" alt="Devanagari Gujarati Inscription">
+
+<select onchange="changeLanguage(this.value)">
+    <option value="en">English</option>
+    <option value="gu">ગુજરાતી</option>
+    <option value="hi">हिन्दी</option>
+</select>
+
+<div class="info">
+<p id="details">
+<strong>Period:</strong> Medieval Period<br>
+<strong>Material:</strong> Stone Inscription<br>
+<strong>Script:</strong> Devanagari Gujarati
+</p>
+</div>
+
+<p id="description">
+
+This inscription is an important example of the historical writing tradition of Gujarat. Written in the Devanagari-Gujarati script, it reflects the linguistic and cultural heritage of the region.
+
+Such inscriptions were engraved on temples, pillars and public monuments to preserve important information. They often recorded religious donations, royal grants, construction activities and significant historical events.
+
+The script used in this inscription represents an early stage in the development of Gujarati writing. Through such inscriptions historians gain valuable knowledge about ancient administration, social life, economic activities and cultural traditions.
+
+Today this artifact serves as an important source for studying Gujarat's history and heritage and demonstrates how information was preserved before the modern age.
+
+</p>
+
+</div>
+
+<script>
+
+const data = {
+
+en:{
+title:"Inscription in Devanagari Gujarati",
+
+details:`<strong>Period:</strong> Medieval Period<br>
+<strong>Material:</strong> Stone Inscription<br>
+<strong>Script:</strong> Devanagari Gujarati`,
+
+description:`This inscription is an important example of the historical writing tradition of Gujarat. Written in the Devanagari-Gujarati script, it reflects the linguistic and cultural heritage of the region.<br><br>
+
+Such inscriptions were engraved on temples, pillars and public monuments to preserve important information. They often recorded religious donations, royal grants, construction activities and significant historical events.<br><br>
+
+The script used in this inscription represents an early stage in the development of Gujarati writing. Through such inscriptions historians gain valuable knowledge about ancient administration, social life, economic activities and cultural traditions.<br><br>
+
+Today this artifact serves as an important source for studying Gujarat's history and heritage and demonstrates how information was preserved before the modern age.`
+
+},
+
+gu:{
+title:"દેવનાગરી ગુજરાતી શિલાલેખ",
+
+details:`<strong>સમયગાળો:</strong> મધ્યકાલીન સમય<br>
+<strong>સામગ્રી:</strong> પથ્થર પર કોતરાયેલ શિલાલેખ<br>
+<strong>લિપિ:</strong> દેવનાગરી ગુજરાતી`,
+
+description:`આ શિલાલેખ ગુજરાતની ઐતિહાસિક લેખન પરંપરાનું મહત્વપૂર્ણ ઉદાહરણ છે. દેવનાગરી-ગુજરાતી લિપિમાં લખાયેલો આ લેખ પ્રદેશની ભાષાકીય અને સાંસ્કૃતિક વારસાની ઝાંખી કરાવે છે.<br><br>
+
+પ્રાચીન સમયમાં આવા શિલાલેખો મંદિરો, સ્તંભો અને જાહેર સ્મારકો પર કોતરવામાં આવતા હતા જેથી મહત્વપૂર્ણ માહિતી ભવિષ્યની પેઢીઓ સુધી સાચવી શકાય.<br><br>
+
+આવા લેખોમાં દાન, ધાર્મિક પ્રવૃત્તિઓ, રાજકીય નિર્ણયો, જમીન અનુદાન અને અન્ય મહત્વપૂર્ણ ઘટનાઓનો ઉલ્લેખ જોવા મળે છે.<br><br>
+
+આ શિલાલેખ ગુજરાતના સમૃદ્ધ ઇતિહાસ અને સાંસ્કૃતિક વારસાના અભ્યાસ માટે મહત્વપૂર્ણ સ્ત્રોત છે.`
+
+},
+
+hi:{
+title:"देवनागरी गुजराती अभिलेख",
+
+details:`<strong>काल:</strong> मध्यकालीन काल<br>
+<strong>सामग्री:</strong> पत्थर पर उत्कीर्ण अभिलेख<br>
+<strong>लिपि:</strong> देवनागरी गुजराती`,
+
+description:`यह अभिलेख गुजरात की ऐतिहासिक लेखन परंपरा का एक महत्वपूर्ण उदाहरण है। देवनागरी-गुजराती लिपि में लिखा गया यह अभिलेख क्षेत्र की भाषाई और सांस्कृतिक विरासत को दर्शाता है।<br><br>
+
+प्राचीन समय में ऐसे अभिलेख मंदिरों, स्तंभों और सार्वजनिक स्मारकों पर अंकित किए जाते थे ताकि महत्वपूर्ण जानकारी को सुरक्षित रखा जा सके।<br><br>
+
+इन अभिलेखों में धार्मिक दान, राजकीय आदेश, भूमि अनुदान तथा महत्वपूर्ण ऐतिहासिक घटनाओं का विवरण मिलता है।<br><br>
+
+यह अभिलेख गुजरात के इतिहास, संस्कृति और भाषा के अध्ययन के लिए एक महत्वपूर्ण स्रोत माना जाता है।`
+}
+
+};
+
+function changeLanguage(lang){
+document.getElementById("title").innerHTML=data[lang].title;
+document.getElementById("details").innerHTML=data[lang].details;
+document.getElementById("description").innerHTML=data[lang].description;
+}
+
+</script>
+
+</body>
+</html>
